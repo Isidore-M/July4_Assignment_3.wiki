@@ -1,1 +1,1 @@
-&copy; Foody may the fork be with you 2025
+&copy; Foody corp. 2025 all rights reserved.
