@@ -18,18 +18,6 @@ Whether you’re a beginner cook or a pro chef, Recipe Finder is built to help y
 
 ⸻
 
-⚡ Getting Started
-
-Want to try it out? Head over to our Installation Guide for detailed instructions on:
-
-✅ Setting up locally
-✅ Running the app
-✅ Adding sample data
-
-No prior experience? Don’t worry! We designed Recipe Finder to be easy for everyone.
-
-⸻
-
 🚀 How to Use
 
 1️⃣ Open the app.
