@@ -1,7 +1,7 @@
 🥗 Welcome to the Recipe Finder Wiki
 
 Your ultimate companion for discovering, saving, and sharing amazing recipes—right from your own kitchen!
-
+⸻
 
 ![Alt Text](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExc2cyeXR2bXRtM2hweWVoOHNjemhrd3duMGRsam8wbXA5dTVyZ3RwYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9u4PtvArRfITr30tev/giphy.gif)
 
